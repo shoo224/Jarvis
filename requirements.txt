@@ -1,0 +1,24 @@
+# JARVIS – Local Voice Assistant
+# Install with: pip install -r requirements.txt
+
+# ── Speech-to-Text ────────────────────────────────────────────────────────────
+openai-whisper          # Local Whisper STT
+sounddevice             # Microphone capture
+scipy                   # WAV helpers for Whisper
+numpy
+
+# ── LLM (Ollama REST client) ───────────────────────────────────────────────────
+requests                # HTTP calls to Ollama API
+
+# ── Text-to-Speech ────────────────────────────────────────────────────────────
+pyttsx3                 # Local TTS (no internet required)
+
+# ── Automation & System ───────────────────────────────────────────────────────
+pyautogui               # GUI automation (click, type, screenshot)
+psutil                  # CPU / RAM / disk stats
+
+# ── Browser Automation ────────────────────────────────────────────────────────
+playwright              # After install, run: playwright install chromium
+
+# ── Optional / Already in stdlib ─────────────────────────────────────────────
+# os, subprocess, platform, shutil, webbrowser, threading, datetime, random, re, json
